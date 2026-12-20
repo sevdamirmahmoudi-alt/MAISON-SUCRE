@@ -1,0 +1,1435 @@
+
+/* ==============================
+   MAISON SUCRÉ
+   LUXURY FRENCH PATISSERIE
+============================== */
+
+
+/* ROOT */
+
+:root {
+
+    --cream: #F5F0E8;
+    --beige: #D8C6AE;
+    --caramel: #A67C62;
+    --cocoa: #51362F;
+    --espresso: #29201D;
+
+    --heading: "Cormorant Garamond", serif;
+    --body: "DM Sans", sans-serif;
+
+}
+
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--cream);
+    color: var(--espresso);
+    font-family: var(--body);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* HEADER */
+
+.header {
+
+    width: 100%;
+    min-height: 90px;
+
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid rgba(81, 54, 47, 0.15);
+
+}
+
+
+/* LOGO */
+
+.logo {
+
+    font-family: var(--heading);
+    font-size: 27px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+
+}
+
+.logo span {
+    color: var(--caramel);
+}
+
+
+/* NAVIGATION */
+
+.navigation {
+
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.navigation a {
+
+    font-size: 12px;
+    letter-spacing: 0.5px;
+
+    transition: color 0.3s ease;
+
+}
+
+.navigation a:hover {
+    color: var(--caramel);
+}
+
+
+/* HEADER ACTIONS */
+
+.header-actions {
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.language-btn {
+
+    border: none;
+    background: transparent;
+    color: var(--cocoa);
+    font-size: 12px;
+
+}
+
+.order-btn {
+
+    background: var(--cocoa);
+    color: var(--cream);
+
+    padding: 13px 22px;
+
+    font-size: 11px;
+
+    transition: 0.3s ease;
+
+}
+
+.order-btn:hover {
+    background: var(--caramel);
+}
+
+
+/* HERO */
+
+.hero {
+
+    min-height: 680px;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+
+    align-items: center;
+
+    padding: 65px 7%;
+    gap: 55px;
+
+}
+
+
+/* HERO CONTENT */
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-subtitle {
+
+    color: var(--caramel);
+
+    font-size: 11px;
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+
+}
+
+.hero h1 {
+
+    font-family: var(--heading);
+
+    font-size: clamp(55px, 6vw, 88px);
+
+    line-height: 0.98;
+    font-weight: 500;
+
+    color: var(--cocoa);
+
+}
+
+.hero h1 em {
+    color: var(--caramel);
+}
+
+.hero-description {
+
+    max-width: 390px;
+
+    margin-top: 25px;
+
+    color: #806D62;
+
+    font-size: 14px;
+    line-height: 2;
+
+}
+
+
+/* HERO BUTTON */
+
+.hero-btn {
+
+    display: inline-block;
+
+    margin-top: 35px;
+
+    padding: 16px 27px;
+
+    background: var(--cocoa);
+    color: var(--cream);
+
+    font-size: 12px;
+
+    transition: 0.3s ease;
+
+}
+
+.hero-btn:hover {
+
+    background: var(--caramel);
+    transform: translateY(-3px);
+
+}
+
+
+/* HERO IMAGE */
+
+.hero-image {
+
+    width: 100%;
+    min-height: 500px;
+
+    background-color: var(--beige);
+
+    background-image:
+        url("../assets/images/hero/hero-pastry.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+
+}
+
+
+/* IMAGE LABEL */
+
+.image-label {
+
+    position: absolute;
+
+    bottom: 25px;
+    left: 25px;
+
+    color: white;
+
+    font-size: 11px;
+    letter-spacing: 1px;
+
+}
+
+.image-label p {
+    margin-top: 8px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .header {
+        padding: 0 4%;
+    }
+
+    .hero {
+        padding: 50px 5%;
+        gap: 30px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .header {
+        flex-wrap: wrap;
+        padding: 20px 5%;
+        gap: 20px;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .header-actions {
+        gap: 10px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 62px;
+    }
+
+    .hero-image {
+        min-height: 380px;
+    }
+
+}
+
+/* =================================
+   07. CREATIONS SECTION
+================================= */
+
+.creations {
+
+    padding: 110px 7% 120px;
+
+    background-color: #F9F6F0;
+
+}
+
+
+/* SECTION HEADER */
+
+.creations-header {
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    margin-bottom: 55px;
+
+    gap: 30px;
+
+}
+
+
+.section-subtitle {
+
+    color: var(--caramel);
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.creations-heading h2 {
+
+    font-family: var(--heading);
+
+    font-size: clamp(42px, 5vw, 65px);
+
+    font-weight: 500;
+
+    line-height: 1.1;
+
+    color: var(--cocoa);
+
+}
+
+
+.creations-heading h2 em {
+
+    color: var(--caramel);
+
+}
+
+
+.creations-description {
+
+    max-width: 330px;
+
+    color: #806D62;
+
+    font-size: 13px;
+
+    line-height: 2;
+
+    padding-bottom: 5px;
+
+}
+
+
+/* CATEGORY GRID */
+
+.creations-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 22px;
+
+}
+
+
+/* CATEGORY CARD */
+
+.creation-card {
+
+    display: block;
+
+    min-width: 0;
+
+}
+
+
+.creation-image {
+
+    width: 100%;
+
+    aspect-ratio: 3 / 4;
+
+    overflow: hidden;
+
+    position: relative;
+
+    background-color: var(--beige);
+
+}
+
+
+.creation-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.8s ease;
+
+}
+
+
+.creation-card:hover .creation-image img {
+
+    transform: scale(1.07);
+
+}
+
+
+/* IMAGE NUMBER */
+
+.creation-number {
+
+    position: absolute;
+
+    top: 17px;
+
+    left: 17px;
+
+    color: white;
+
+    font-family: var(--heading);
+
+    font-size: 17px;
+
+}
+
+
+/* CARD INFO */
+
+.creation-info {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding-top: 20px;
+
+    border-bottom: 1px solid rgba(81, 54, 47, 0.2);
+
+    padding-bottom: 17px;
+
+}
+
+
+.creation-info h3 {
+
+    font-family: var(--heading);
+
+    font-size: 23px;
+
+    font-weight: 500;
+
+    color: var(--cocoa);
+
+}
+
+
+.creation-info p {
+
+    font-size: 11px;
+
+    color: #927F72;
+
+    margin-top: 6px;
+
+}
+
+
+.creation-arrow {
+
+    font-size: 22px;
+
+    color: var(--caramel);
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.creation-card:hover .creation-arrow {
+
+    transform: translate(4px, -4px);
+
+}
+
+
+/* CREATIONS RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .creations-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .creations {
+
+        padding: 75px 6%;
+
+    }
+
+    .creations-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        margin-bottom: 35px;
+
+        gap: 15px;
+
+    }
+
+    .creations-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+    }
+
+    .creation-image {
+
+        aspect-ratio: 4 / 5;
+
+    }
+
+}
+
+/* =================================
+   08. FEATURED RECIPES
+================================= */
+
+.featured-recipes {
+
+    padding: 110px 7% 120px;
+
+    background-color: var(--cream);
+
+}
+
+
+/* SECTION HEADER */
+
+.featured-header {
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    margin-bottom: 55px;
+
+    gap: 25px;
+
+}
+
+
+.featured-header h2 {
+
+    font-family: var(--heading);
+
+    font-size: clamp(42px, 5vw, 65px);
+
+    font-weight: 500;
+
+    line-height: 1.1;
+
+    color: var(--cocoa);
+
+}
+
+
+.featured-header h2 em {
+
+    color: var(--caramel);
+
+}
+
+
+/* VIEW ALL BUTTON */
+
+.view-all-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding-bottom: 10px;
+
+    border-bottom: 1px solid var(--caramel);
+
+    color: var(--cocoa);
+
+    font-size: 12px;
+
+    transition: color 0.3s ease;
+
+}
+
+
+.view-all-btn:hover {
+
+    color: var(--caramel);
+
+}
+
+
+/* RECIPES GRID */
+
+.recipes-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 28px;
+
+}
+
+
+/* RECIPE CARD */
+
+.recipe-card {
+
+    min-width: 0;
+
+    background-color: #F9F6F0;
+
+    overflow: hidden;
+
+}
+
+
+/* RECIPE IMAGE */
+
+.recipe-image {
+
+    display: block;
+
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 4 / 4.5;
+
+    overflow: hidden;
+
+    background-color: var(--beige);
+
+}
+
+
+.recipe-image img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.8s ease;
+
+}
+
+
+.recipe-card:hover .recipe-image img {
+
+    transform: scale(1.06);
+
+}
+
+
+/* RECIPE CATEGORY */
+
+.recipe-category {
+
+    position: absolute;
+
+    top: 18px;
+
+    left: 18px;
+
+    padding: 9px 13px;
+
+    background-color: var(--cream);
+
+    color: var(--cocoa);
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* RECIPE CONTENT */
+
+.recipe-content {
+
+    padding: 25px 22px 28px;
+
+}
+
+
+/* RECIPE META */
+
+.recipe-meta {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    color: var(--caramel);
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 17px;
+
+}
+
+
+/* RECIPE TITLE */
+
+.recipe-content h3 {
+
+    font-family: var(--heading);
+
+    font-size: 27px;
+
+    font-weight: 500;
+
+    color: var(--cocoa);
+
+    margin-bottom: 12px;
+
+}
+
+
+/* RECIPE DESCRIPTION */
+
+.recipe-content > p {
+
+    color: #806D62;
+
+    font-size: 12px;
+
+    line-height: 1.9;
+
+    min-height: 46px;
+
+}
+
+
+/* RECIPE LINK */
+
+.recipe-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 23px;
+
+    padding-bottom: 7px;
+
+    border-bottom: 1px solid rgba(81, 54, 47, 0.3);
+
+    color: var(--cocoa);
+
+    font-size: 11px;
+
+    transition: 0.3s ease;
+
+}
+
+
+.recipe-link span {
+
+    color: var(--caramel);
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.recipe-link:hover {
+
+    color: var(--caramel);
+
+}
+
+
+.recipe-link:hover span {
+
+    transform: translateX(5px);
+
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+
+    .recipes-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .featured-recipes {
+
+        padding: 75px 6%;
+
+    }
+
+    .featured-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        margin-bottom: 35px;
+
+    }
+
+    .recipes-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+    }
+
+    .recipe-image {
+
+        aspect-ratio: 4 / 4.5;
+
+    }
+
+}
+
+/* ==============================
+   THE ART OF FRENCH PASTRY
+============================== */
+
+.art-section {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 90px;
+    padding: 120px 8%;
+    background: #F5F0E8;
+}
+
+.art-image {
+    position: relative;
+    height: 620px;
+    overflow: hidden;
+}
+
+.art-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.art-image-label {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    right: 25px;
+
+    display: flex;
+    justify-content: space-between;
+
+    padding: 16px 18px;
+    background: rgba(245, 240, 232, 0.9);
+}
+
+.art-image-label span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #51362F;
+}
+
+.art-content {
+    max-width: 470px;
+}
+
+.art-eyebrow {
+    color: #A67C62;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.art-content h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(45px, 5vw, 65px);
+    line-height: 1.1;
+    font-weight: 500;
+    color: #29201D;
+    margin: 25px 0;
+}
+
+.art-content h2 em {
+    display: block;
+    color: #A67C62;
+    font-weight: 400;
+}
+
+.art-line {
+    width: 65px;
+    height: 1px;
+    background: #A67C62;
+    margin: 30px 0;
+}
+
+.art-content p {
+    color: #78665B;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.art-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+
+    margin-top: 25px;
+    padding-bottom: 10px;
+
+    color: #51362F;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+
+    border-bottom: 1px solid #A67C62;
+    transition: color 0.3s ease;
+}
+
+.art-button:hover {
+    color: #A67C62;
+}
+
+.art-button span {
+    font-size: 17px;
+}
+
+/* =================================
+   05. WHY CHOOSE MAISON SUCRE
+================================= */
+
+.why-section {
+    padding: 120px 8%;
+    background: #F5F0E8;
+}
+
+.why-header {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 65px;
+}
+
+.why-eyebrow {
+    display: block;
+    color: #A67C62;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.why-header h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(42px, 5vw, 58px);
+    font-weight: 500;
+    line-height: 1.15;
+    color: #29201D;
+    margin-bottom: 18px;
+}
+
+.why-header h2 em {
+    color: #A67C62;
+    font-weight: 400;
+}
+
+.why-header p {
+    color: #78665B;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.why-card {
+    position: relative;
+    padding: 35px 30px 40px;
+    background: #FBF9F5;
+    border: 1px solid #E8DED2;
+    transition: transform 0.4s ease,
+                border-color 0.4s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+    border-color: #A67C62;
+}
+
+.why-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 45px;
+}
+
+.why-number {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #A67C62;
+}
+
+.why-icon {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 35px;
+    color: #A67C62;
+}
+
+.why-card h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    font-weight: 500;
+    color: #29201D;
+    margin-bottom: 16px;
+}
+
+.why-card p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #78665B;
+    margin-bottom: 30px;
+}
+
+.why-card-line {
+    display: block;
+    width: 45px;
+    height: 1px;
+    background: #A67C62;
+    transition: width 0.4s ease;
+}
+
+.why-card:hover .why-card-line {
+    width: 100%;
+}
+
+/* =================================
+   06. FINAL CALL TO ACTION
+================================= */
+
+.cta-section {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 480px;
+    padding: 90px 8%;
+    background: #29201D;
+    text-align: center;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.cta-eyebrow {
+    display: block;
+    color: #D8C6AE;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.cta-content h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(45px, 6vw, 72px);
+    line-height: 1.1;
+    font-weight: 400;
+    color: #F5F0E8;
+    margin-bottom: 22px;
+}
+
+.cta-content h2 em {
+    display: block;
+    color: #C5A58D;
+    font-weight: 400;
+}
+
+.cta-content p {
+    color: #D8C6AE;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    padding: 16px 23px;
+    border: 1px solid #A67C62;
+    color: #F5F0E8;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    transition: background 0.3s ease,
+                color 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #D8C6AE;
+    color: #29201D;
+}
+
+.cta-button span {
+    font-size: 17px;
+}
+
+.cta-decoration {
+    position: absolute;
+    right: -25px;
+    bottom: -55px;
+    display: flex;
+    flex-direction: column;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(80px, 15vw, 190px);
+    line-height: 0.8;
+    color: rgba(245, 240, 232, 0.035);
+    pointer-events: none;
+}
+
+/* =========================================
+   06. FINAL CALL TO ACTION
+========================================= */
+
+.cta-section {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 480px;
+    padding: 90px 8%;
+    background: #29201D;
+    text-align: center;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.cta-eyebrow {
+    display: block;
+    color: #D8C6AE;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.cta-content h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(45px, 6vw, 72px);
+    line-height: 1.1;
+    font-weight: 400;
+    color: #F5F0E8;
+    margin-bottom: 22px;
+}
+
+.cta-content h2 em {
+    display: block;
+    color: #C5A58D;
+    font-weight: 400;
+}
+
+.cta-content p {
+    color: #D8C6AE;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    padding: 16px 23px;
+    border: 1px solid #A67C62;
+    color: #F5F0E8;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #D8C6AE;
+    color: #29201D;
+}
+
+.cta-button span {
+    font-size: 17px;
+}
+
+.cta-decoration {
+    position: absolute;
+    right: -25px;
+    bottom: -55px;
+    display: flex;
+    flex-direction: column;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(80px, 15vw, 190px);
+    line-height: 0.8;
+    color: rgba(245, 240, 232, 0.035);
+    pointer-events: none;
+}
+
+
+/* =========================================
+   07. FOOTER
+========================================= */
+
+.footer {
+    background: #211A17;
+    color: #F5F0E8;
+    padding: 85px 8% 25px;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+    column-gap: 55px;
+    row-gap: 45px;
+    padding-bottom: 65px;
+}
+
+.footer-logo {
+    display: inline-block;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    letter-spacing: 2px;
+    color: #F5F0E8;
+    text-decoration: none;
+    margin-bottom: 22px;
+}
+
+.footer-logo span {
+    color: #C5A58D;
+}
+
+.footer-description {
+    max-width: 280px;
+    color: #B9AAA0;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-column h3 {
+    color: #C5A58D;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.footer-column > a {
+    color: #CFC3B9;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-column > a:hover {
+    color: #F5F0E8;
+}
+
+.footer-contact p {
+    color: #B9AAA0;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.footer-column .footer-contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    color: #C5A58D;
+    border-bottom: 1px solid #806453;
+    padding-bottom: 8px;
+}
+
+.footer-contact-link span {
+    font-size: 17px;
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(245, 240, 232, 0.12);
+}
+
+.footer-bottom p,
+.back-to-top {
+    color: #93857D;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+}
+
+.back-to-top {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.back-to-top:hover {
+    color: #F5F0E8;
+}

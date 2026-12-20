@@ -1,0 +1,345 @@
+
+/* =========================================
+   MAISON SUCRÉ — RECIPES PAGE
+========================================= */
+
+.recipes-hero {
+    position: relative;
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 8%;
+    background: #EAE1D5;
+    text-align: center;
+}
+
+.recipes-hero-content {
+    max-width: 850px;
+}
+
+.recipes-eyebrow {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #A67C62;
+    margin-bottom: 28px;
+}
+
+.recipes-hero h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(60px, 8vw, 105px);
+    line-height: 0.95;
+    font-weight: 400;
+    color: #29201D;
+    margin-bottom: 30px;
+}
+
+.recipes-hero h1 em {
+    display: block;
+    color: #A67C62;
+}
+
+.recipes-hero-content p {
+    max-width: 570px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 2;
+    color: #6D5B51;
+}
+
+.recipes-hero-bottom {
+    position: absolute;
+    bottom: 30px;
+    left: 8%;
+    right: 8%;
+    display: flex;
+    justify-content: space-between;
+    color: #806453;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/* INTRODUCTION */
+
+.recipes-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 110px 8%;
+    background: #F5F0E8;
+}
+
+.recipes-intro-heading {
+    max-width: 550px;
+}
+
+.recipes-intro h2,
+.collection-header h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(42px, 5vw, 65px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #29201D;
+    margin-top: 20px;
+}
+
+.recipes-intro h2 em,
+.collection-header h2 em {
+    color: #A67C62;
+}
+
+.recipes-intro > p {
+    max-width: 400px;
+    color: #76665C;
+    font-size: 14px;
+    line-height: 2;
+}
+
+
+/* COLLECTION */
+
+.recipe-collection {
+    padding: 90px 8% 120px;
+    background: #F5F0E8;
+}
+
+.collection-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 45px;
+}
+
+.collection-count {
+    color: #A67C62;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* FILTERS */
+
+.recipe-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 45px;
+}
+
+.filter-btn {
+    padding: 12px 22px;
+    border: 1px solid #D8C6AE;
+    background: transparent;
+    color: #51362F;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #29201D;
+    color: #F5F0E8;
+    border-color: #29201D;
+}
+
+
+/* RECIPE CARDS */
+
+.recipe-collection .recipes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.recipe-collection .recipe-card {
+    background: #FAF7F2;
+    transition: transform 0.35s ease;
+}
+
+.recipe-collection .recipe-card:hover {
+    transform: translateY(-7px);
+}
+
+.recipe-collection .recipe-image {
+    position: relative;
+    display: block;
+    height: 340px;
+    overflow: hidden;
+}
+
+.recipe-collection .recipe-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.recipe-collection .recipe-card:hover img {
+    transform: scale(1.06);
+}
+
+.recipe-collection .recipe-category {
+    position: absolute;
+    left: 18px;
+    bottom: 18px;
+    padding: 10px 13px;
+    background: #F5F0E8;
+    color: #51362F;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.recipe-collection .recipe-content {
+    padding: 25px;
+}
+
+.recipe-collection .recipe-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #A67C62;
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.recipe-collection .recipe-content h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    font-weight: 500;
+    color: #29201D;
+    margin-bottom: 12px;
+}
+
+.recipe-collection .recipe-content p {
+    color: #81736A;
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+.recipe-collection .recipe-link {
+    display: inline-block;
+    color: #A67C62;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid #D8C6AE;
+    padding-bottom: 7px;
+}
+
+
+/* FILTER EMPTY STATE */
+
+.recipe-card.hidden {
+    display: none;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .recipes-intro {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .recipe-collection .recipes-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .recipes-hero {
+        min-height: 480px;
+        padding: 80px 7%;
+    }
+
+    .recipes-hero h1 {
+        font-size: 58px;
+    }
+
+    .recipes-hero-content p {
+        font-size: 12px;
+    }
+
+    .recipes-hero-bottom {
+        left: 7%;
+        right: 7%;
+        font-size: 8px;
+    }
+
+    .recipes-intro {
+        padding: 75px 7%;
+    }
+
+    .recipe-collection {
+        padding: 70px 7%;
+    }
+
+    .collection-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .recipe-collection .recipes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recipe-collection .recipe-image {
+        height: 320px;
+    }
+
+}
+
+/* =========================================
+   FIX — RECIPE CATEGORY LABELS
+========================================= */
+
+.recipe-collection .recipe-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.recipe-collection .recipe-image .recipe-category {
+    position: absolute;
+
+    top: auto;
+    right: auto;
+    bottom: 18px;
+    left: 18px;
+
+    display: inline-block;
+
+    width: auto;
+    height: auto;
+
+    min-width: 0;
+    min-height: 0;
+
+    padding: 11px 15px;
+
+    background: #F5F0E8;
+    color: #51362F;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    line-height: 1.4;
+
+    letter-spacing: 1.2px;
+    white-space: nowrap;
+
+    border: none;
+    z-index: 2;
+}

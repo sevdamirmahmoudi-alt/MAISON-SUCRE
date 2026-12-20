@@ -1,0 +1,375 @@
+
+/* =========================================
+   MAISON SUCRÉ
+   RECIPE DETAILS PAGE
+========================================= */
+
+
+/* BREADCRUMB */
+
+.recipe-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 25px 8%;
+    background: #F5F0E8;
+    color: #A67C62;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.recipe-breadcrumb a {
+    color: #76665C;
+    text-decoration: none;
+}
+
+.recipe-breadcrumb a:hover {
+    color: #A67C62;
+}
+
+
+/* HERO */
+
+.detail-hero {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 75px;
+    padding: 45px 8% 100px;
+    background: #F5F0E8;
+}
+
+.detail-image {
+    position: relative;
+    height: 650px;
+    overflow: hidden;
+}
+
+.detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.detail-image-label {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    padding: 12px 16px;
+    background: #F5F0E8;
+    color: #51362F;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.detail-content {
+    max-width: 520px;
+}
+
+.detail-eyebrow {
+    color: #A67C62;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.detail-content h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(55px, 6vw, 85px);
+    line-height: 0.95;
+    font-weight: 400;
+    color: #29201D;
+    margin: 30px 0;
+}
+
+.detail-content h1 em {
+    display: block;
+    color: #A67C62;
+}
+
+.detail-line {
+    width: 65px;
+    height: 1px;
+    background: #A67C62;
+    margin-bottom: 25px;
+}
+
+.detail-description {
+    color: #76665C;
+    font-size: 14px;
+    line-height: 2;
+    max-width: 450px;
+}
+
+.detail-meta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 35px 0;
+    padding: 25px 0;
+    border-top: 1px solid #D8C6AE;
+    border-bottom: 1px solid #D8C6AE;
+}
+
+.meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.meta-label {
+    color: #A67C62;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.meta-item strong {
+    color: #51362F;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.detail-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    padding: 17px 22px;
+    background: #29201D;
+    color: #F5F0E8;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    transition: background 0.3s ease;
+}
+
+.detail-button:hover {
+    background: #A67C62;
+}
+
+
+/* INTRO */
+
+.detail-intro {
+    padding: 110px 8%;
+    text-align: center;
+    background: #EAE1D5;
+}
+
+.detail-intro h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(45px, 6vw, 70px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #29201D;
+    margin: 20px 0;
+}
+
+.detail-intro h2 em {
+    color: #A67C62;
+}
+
+.detail-intro p {
+    max-width: 650px;
+    margin: auto;
+    color: #76665C;
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* WORKSPACE */
+
+.recipe-workspace {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 80px;
+    padding: 110px 8%;
+    background: #F5F0E8;
+}
+
+.ingredients-panel h2,
+.method-panel h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 400;
+    color: #29201D;
+    margin: 20px 0;
+}
+
+.ingredients-panel h2 em,
+.method-panel h2 em {
+    color: #A67C62;
+}
+
+.panel-description {
+    color: #81736A;
+    font-size: 12px;
+    line-height: 2;
+    margin-bottom: 35px;
+}
+
+
+/* INGREDIENTS */
+
+.ingredient-group {
+    margin-bottom: 35px;
+}
+
+.ingredient-group h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    font-weight: 600;
+    color: #51362F;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #D8C6AE;
+}
+
+.ingredient-group ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ingredient-group li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(216, 198, 174, 0.5);
+    color: #76665C;
+    font-size: 12px;
+}
+
+.ingredient-group li strong {
+    color: #A67C62;
+    font-size: 10px;
+    font-weight: 500;
+    text-align: right;
+}
+
+
+/* METHOD */
+
+.method-step {
+    display: grid;
+    grid-template-columns: 55px 1fr;
+    gap: 20px;
+    padding: 28px 0;
+    border-bottom: 1px solid #D8C6AE;
+}
+
+.step-number {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    color: #A67C62;
+}
+
+.method-step h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    font-weight: 600;
+    color: #51362F;
+    margin-bottom: 10px;
+}
+
+.method-step p {
+    color: #81736A;
+    font-size: 12px;
+    line-height: 2;
+}
+
+
+/* FINAL CTA */
+
+.detail-footer-cta {
+    padding: 100px 8%;
+    background: #29201D;
+    text-align: center;
+}
+
+.detail-footer-cta h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(45px, 6vw, 70px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #F5F0E8;
+    margin: 25px 0 35px;
+}
+
+.detail-footer-cta h2 em {
+    color: #C5A58D;
+}
+
+.detail-footer-cta .detail-button {
+    background: transparent;
+    border: 1px solid #A67C62;
+}
+
+.detail-footer-cta .detail-button:hover {
+    background: #A67C62;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .detail-hero {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .detail-image {
+        height: 550px;
+    }
+
+    .recipe-workspace {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .recipe-breadcrumb {
+        padding: 20px 7%;
+        font-size: 9px;
+    }
+
+    .detail-hero {
+        padding: 25px 7% 70px;
+    }
+
+    .detail-image {
+        height: 400px;
+    }
+
+    .detail-content h1 {
+        font-size: 60px;
+    }
+
+    .detail-meta {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .detail-intro {
+        padding: 75px 7%;
+    }
+
+    .recipe-workspace {
+        padding: 75px 7%;
+    }
+
+    .ingredients-panel h2,
+    .method-panel h2 {
+        font-size: 42px;
+    }
+
+    .detail-footer-cta {
+        padding: 75px 7%;
+    }
+
+}

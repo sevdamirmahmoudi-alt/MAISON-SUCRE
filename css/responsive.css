@@ -1,0 +1,182 @@
+
+/* ART SECTION RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .art-section {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 80px 7%;
+    }
+
+    .art-image {
+        height: 500px;
+    }
+
+    .art-content {
+        max-width: 100%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .art-section {
+        padding: 65px 6%;
+        gap: 35px;
+    }
+
+    .art-image {
+        height: 380px;
+    }
+
+    .art-image-label {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        padding: 12px;
+    }
+
+    .art-image-label span {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+}
+
+/* =================================
+   WHY SECTION RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+    .why-section {
+        padding: 90px 6%;
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .why-section {
+        padding: 70px 6%;
+    }
+
+    .why-header {
+        margin-bottom: 40px;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .why-card {
+        padding: 28px 25px 32px;
+    }
+
+    .why-card-top {
+        margin-bottom: 30px;
+    }
+
+}
+
+/* =================================
+   CTA RESPONSIVE
+================================= */
+
+@media (max-width: 600px) {
+
+    .cta-section {
+        min-height: 420px;
+        padding: 75px 7%;
+    }
+
+    .cta-content h2 {
+        font-size: 46px;
+    }
+
+    .cta-content p {
+        font-size: 13px;
+    }
+
+    .cta-decoration {
+        right: -10px;
+        bottom: -25px;
+    }
+
+}
+
+/* =========================================
+   CTA & FOOTER RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 35px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .cta-section {
+        min-height: 420px;
+        padding: 75px 7%;
+    }
+
+    .cta-content h2 {
+        font-size: 46px;
+    }
+
+    .cta-content p {
+        font-size: 13px;
+    }
+
+    .cta-decoration {
+        right: -10px;
+        bottom: -25px;
+    }
+
+    .footer {
+        padding: 65px 7% 25px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 25px;
+        row-gap: 40px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-description {
+        max-width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .footer-main {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+}

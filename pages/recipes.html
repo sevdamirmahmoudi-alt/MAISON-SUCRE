@@ -1,0 +1,705 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+
+    <!-- BASIC SETTINGS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore professional French pastry recipes, from delicate tarts to elegant cakes, with Maison Sucré.">
+
+    <meta name="theme-color" content="#F5F0E8">
+
+    <title>Our Recipes | MAISON SUCRÉ</title>
+
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/recipes.css">
+
+</head>
+
+
+<body id="top">
+
+
+    <!-- =====================================
+         01. HEADER
+    ====================================== -->
+
+    <header class="header">
+
+        <a href="../index.html" class="logo"
+            aria-label="Maison Sucré homepage">
+
+            MAISON <span>SUCRÉ</span>
+
+        </a>
+
+
+        <nav class="navigation" aria-label="Main navigation">
+
+            <a href="../index.html" data-i18n="home">
+                Home
+            </a>
+
+            <a href="recipes.html"
+                class="active"
+                aria-current="page"
+                data-i18n="recipes">
+
+                Recipes
+
+            </a>
+
+            <a href="shop.html" data-i18n="shop">
+                Shop
+            </a>
+
+            <a href="about.html" data-i18n="story">
+                Our Story
+            </a>
+
+            <a href="contact.html" data-i18n="contact">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <div class="header-actions">
+
+            <button
+                class="language-btn"
+                id="languageBtn"
+                type="button"
+                aria-label="Change website language">
+
+                FA / EN
+
+            </button>
+
+
+            <a href="shop.html"
+                class="order-btn"
+                data-i18n="orderNow">
+
+                Order Now
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <main>
+
+
+        <!-- =====================================
+             02. PAGE HERO
+        ====================================== -->
+
+        <section class="recipes-hero">
+
+            <div class="recipes-hero-content">
+
+                <span class="recipes-eyebrow"
+                    data-i18n="recipesHeroEyebrow">
+
+                    THE MAISON SUCRÉ COLLECTION
+
+                </span>
+
+
+                <h1>
+
+                    <span data-i18n="recipesHeroTitle">
+                        The Art of
+                    </span>
+
+                    <em data-i18n="recipesHeroHighlight">
+                        Sweet Creation
+                    </em>
+
+                </h1>
+
+
+                <p data-i18n="recipesHeroDescription">
+
+                    Discover timeless French pastry recipes,
+                    professional techniques and extraordinary
+                    creations made with passion.
+
+                </p>
+
+            </div>
+
+
+            <div class="recipes-hero-bottom">
+
+                <span data-i18n="recipesHeroLabel">
+                    EST. IN THE ART OF PASTRY
+                </span>
+
+                <span data-i18n="recipesHeroNumber">
+                    01 — OUR RECIPES
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             03. INTRODUCTION
+        ====================================== -->
+
+        <section class="recipes-intro">
+
+            <div class="recipes-intro-heading">
+
+                <span class="section-subtitle"
+                    data-i18n="recipesIntroEyebrow">
+
+                    A COLLECTION OF EXCELLENCE
+
+                </span>
+
+
+                <h2>
+
+                    <span data-i18n="recipesIntroTitle">
+                        Crafted with
+                    </span>
+
+                    <em data-i18n="recipesIntroHighlight">
+                        Precision & Passion
+                    </em>
+
+                </h2>
+
+            </div>
+
+
+            <p data-i18n="recipesIntroDescription">
+
+                From traditional French classics to modern
+                patisserie creations, explore recipes designed
+                to inspire creativity and elevate your craft.
+
+            </p>
+
+        </section>
+
+
+
+        <!-- =====================================
+             04. RECIPE COLLECTION
+        ====================================== -->
+
+        <section class="recipe-collection"
+            id="recipeCollection">
+
+
+            <!-- COLLECTION HEADER -->
+
+            <div class="collection-header">
+
+                <div>
+
+                    <span class="section-subtitle"
+                        data-i18n="collectionEyebrow">
+
+                        EXPLORE OUR COLLECTION
+
+                    </span>
+
+
+                    <h2>
+
+                        <span data-i18n="collectionTitle">
+                            Our
+                        </span>
+
+                        <em data-i18n="collectionHighlight">
+                            Recipes
+                        </em>
+
+                    </h2>
+
+                </div>
+
+
+                <span class="collection-count"
+                    data-i18n="collectionCount">
+
+                    03 SIGNATURE RECIPES
+
+                </span>
+
+            </div>
+
+
+
+            <!-- CATEGORY FILTERS -->
+
+            <div class="recipe-filters"
+                aria-label="Filter recipes by category">
+
+
+                <button
+                    class="filter-btn active"
+                    type="button"
+                    data-filter="all"
+                    aria-pressed="true"
+                    data-i18n="filterAll">
+
+                    All Recipes
+
+                </button>
+
+
+                <button
+                    class="filter-btn"
+                    type="button"
+                    data-filter="tarts"
+                    aria-pressed="false"
+                    data-i18n="filterTarts">
+
+                    Tarts
+
+                </button>
+
+
+                <button
+                    class="filter-btn"
+                    type="button"
+                    data-filter="pastries"
+                    aria-pressed="false"
+                    data-i18n="filterPastries">
+
+                    Pastries
+
+                </button>
+
+
+                <button
+                    class="filter-btn"
+                    type="button"
+                    data-filter="cakes"
+                    aria-pressed="false"
+                    data-i18n="filterCakes">
+
+                    Cakes
+
+                </button>
+
+            </div>
+
+
+
+            <!-- RECIPE GRID -->
+
+            <div class="recipes-grid">
+
+
+                <!-- RECIPE 01 : RASPBERRY TART -->
+
+                <article
+                    class="recipe-card"
+                    id="tarts"
+                    data-category="tarts">
+
+
+                    <a
+                        href="recipe-details.html"
+                        class="recipe-image"
+                        aria-label="Discover Raspberry Velvet Tart recipe">
+
+
+                        <img
+                            src="../assets/images/recipes/raspberry-tart.jpg"
+                            alt="Elegant French raspberry velvet tart"
+                            data-i18n-alt="raspberryImageAlt"
+                            loading="lazy">
+
+
+                        <span class="recipe-category"
+                            data-i18n="recipeCategory1">
+
+                            FRENCH CLASSIC
+
+                        </span>
+
+                    </a>
+
+
+
+                    <div class="recipe-content">
+
+
+                        <div class="recipe-meta">
+
+                            <span data-i18n="recipe1Time">
+                                ◷ 45 MIN
+                            </span>
+
+                            <span data-i18n="intermediate">
+                                INTERMEDIATE
+                            </span>
+
+                        </div>
+
+
+                        <h3 data-i18n="recipe1Title">
+                            Raspberry Velvet Tart
+                        </h3>
+
+
+                        <p data-i18n="recipe1Description">
+
+                            A delicate almond crust filled with
+                            silky cream and fresh raspberries.
+
+                        </p>
+
+
+                        <a
+                            href="recipe-details.html"
+                            class="recipe-link"
+                            aria-label="Discover Raspberry Velvet Tart recipe">
+
+                            <span data-i18n="discoverRecipe">
+                                Discover Recipe
+                            </span>
+
+                            <span aria-hidden="true">→</span>
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- RECIPE 02 : CROISSANT -->
+
+                <article
+                    class="recipe-card"
+                    id="pastries"
+                    data-category="pastries">
+
+
+                    <a
+                        href="#recipeCollection"
+                        class="recipe-image"
+                        aria-label="Classic French Croissant recipe">
+
+
+                        <img
+                            src="../assets/images/recipes/croissant.jpg"
+                            alt="Traditional French butter croissant"
+                            data-i18n-alt="croissantImageAlt"
+                            loading="lazy">
+
+
+                        <span class="recipe-category"
+                            data-i18n="recipeCategory2">
+
+                            BAKERY ESSENTIAL
+
+                        </span>
+
+                    </a>
+
+
+
+                    <div class="recipe-content">
+
+
+                        <div class="recipe-meta">
+
+                            <span data-i18n="recipe2Time">
+                                ◷ 4 HOURS
+                            </span>
+
+                            <span data-i18n="advanced">
+                                ADVANCED
+                            </span>
+
+                        </div>
+
+
+                        <h3 data-i18n="recipe2Title">
+                            Classic French Croissant
+                        </h3>
+
+
+                        <p data-i18n="recipe2Description">
+
+                            Discover the art of laminated dough
+                            and perfectly golden layers.
+
+                        </p>
+
+
+                        <a
+                            href="#recipeCollection"
+                            class="recipe-link"
+                            aria-label="Croissant details coming soon">
+
+                            <span data-i18n="comingSoon">
+                                Coming Soon
+                            </span>
+
+                            <span aria-hidden="true">→</span>
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- RECIPE 03 : CHOCOLATE ENTREMET -->
+
+                <article
+                    class="recipe-card"
+                    id="cakes"
+                    data-category="cakes">
+
+
+                    <a
+                        href="#recipeCollection"
+                        class="recipe-image"
+                        aria-label="Chocolate Entremet recipe">
+
+
+                        <img
+                            src="../assets/images/recipes/chocolate-entremet.jpg"
+                            alt="Elegant French chocolate entremet"
+                            data-i18n-alt="entremetImageAlt"
+                            loading="lazy">
+
+
+                        <span class="recipe-category"
+                            data-i18n="recipeCategory3">
+
+                            SIGNATURE DESSERT
+
+                        </span>
+
+                    </a>
+
+
+
+                    <div class="recipe-content">
+
+
+                        <div class="recipe-meta">
+
+                            <span data-i18n="recipe3Time">
+                                ◷ 90 MIN
+                            </span>
+
+                            <span data-i18n="advanced">
+                                ADVANCED
+                            </span>
+
+                        </div>
+
+
+                        <h3 data-i18n="recipe3Title">
+                            Chocolate Entremet
+                        </h3>
+
+
+                        <p data-i18n="recipe3Description">
+
+                            Layers of chocolate mousse,
+                            rich ganache and delicate sponge.
+
+                        </p>
+
+
+                        <a
+                            href="#recipeCollection"
+                            class="recipe-link"
+                            aria-label="Chocolate Entremet details coming soon">
+
+                            <span data-i18n="comingSoon">
+                                Coming Soon
+                            </span>
+
+                            <span aria-hidden="true">→</span>
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================
+         05. FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+
+
+        <div class="footer-main">
+
+
+            <!-- BRAND INFORMATION -->
+
+            <div class="footer-brand">
+
+
+                <a href="../index.html"
+                    class="footer-logo">
+
+                    MAISON <span>SUCRÉ</span>
+
+                </a>
+
+
+                <p class="footer-description"
+                    data-i18n="footerDescription">
+
+                    The art of French pastry, where
+                    tradition meets creativity and
+                    every creation tells a story.
+
+                </p>
+
+            </div>
+
+
+
+            <!-- EXPLORE LINKS -->
+
+            <div class="footer-column">
+
+                <h3 data-i18n="footerExplore">
+                    EXPLORE
+                </h3>
+
+
+                <a href="../index.html" data-i18n="home">
+                    Home
+                </a>
+
+                <a href="recipes.html" data-i18n="recipes">
+                    Recipes
+                </a>
+
+                <a href="shop.html" data-i18n="shop">
+                    Shop
+                </a>
+
+                <a href="about.html" data-i18n="story">
+                    Our Story
+                </a>
+
+            </div>
+
+
+
+            <!-- INFORMATION LINKS -->
+
+            <div class="footer-column">
+
+                <h3 data-i18n="footerInformation">
+                    INFORMATION
+                </h3>
+
+
+                <a href="contact.html" data-i18n="contactUs">
+                    Contact Us
+                </a>
+
+                <a href="about.html" data-i18n="aboutMaison">
+                    About Maison
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+
+            <p data-i18n="copyright">
+
+                © 2026 MAISON SUCRÉ.
+                ALL RIGHTS RESERVED.
+
+            </p>
+
+
+            <p class="footer-credit"
+                data-i18n="footerCredit">
+
+                CRAFTED WITH PASSION & ELEGANCE
+
+            </p>
+
+
+            <a href="#top"
+                class="back-to-top"
+                data-i18n="backToTop">
+
+                BACK TO TOP ↑
+
+            </a>
+
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================
+         06. JAVASCRIPT
+    ====================================== -->
+
+    <script src="../js/language.js"></script>
+    <script src="../js/recipes.js"></script>
+
+
+</body>
+
+</html>

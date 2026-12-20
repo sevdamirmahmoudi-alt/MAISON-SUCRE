@@ -1,0 +1,394 @@
+
+/* =========================================
+   MAISON SUCRÉ
+   CONTACT PAGE
+========================================= */
+
+
+/* =========================
+   01. CONTACT HERO
+========================= */
+
+.contact-hero {
+    position: relative;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 8%;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(41, 32, 29, 0.55),
+            rgba(41, 32, 29, 0.65)
+        ),
+        url("../assets/images/hero/hero-pastry.jpg") center/cover no-repeat;
+
+    color: #F5F0E8;
+}
+
+.contact-hero-content {
+    max-width: 800px;
+}
+
+.contact-eyebrow {
+    display: block;
+    margin-bottom: 28px;
+    color: #D8C6AE;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.contact-hero h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(55px, 8vw, 95px);
+    font-weight: 400;
+    line-height: 1;
+    margin-bottom: 28px;
+}
+
+.contact-hero h1 em {
+    display: block;
+    color: #D8C6AE;
+    font-weight: 400;
+}
+
+.contact-hero p {
+    max-width: 500px;
+    margin: 0 auto;
+    color: #F5F0E8;
+    font-size: 14px;
+    line-height: 2;
+}
+
+
+/* =========================
+   02. CONTACT MAIN
+========================= */
+
+.contact-main {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 100px;
+    align-items: start;
+    padding: 130px 10%;
+    background: #F5F0E8;
+}
+
+
+/* CONTACT INFORMATION */
+
+.contact-info {
+    padding-top: 20px;
+}
+
+.section-eyebrow {
+    display: block;
+    color: #A67C62;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.contact-info h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(45px, 5vw, 65px);
+    font-weight: 400;
+    line-height: 1.05;
+    color: #29201D;
+    margin-bottom: 30px;
+}
+
+.contact-info h2 em {
+    display: block;
+    color: #A67C62;
+    font-weight: 400;
+}
+
+.contact-description {
+    color: #74645B;
+    font-size: 14px;
+    line-height: 2;
+    max-width: 420px;
+    margin-bottom: 55px;
+}
+
+
+/* CONTACT DETAILS */
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-detail-item {
+    padding: 22px 0;
+    border-top: 1px solid #D8C6AE;
+}
+
+.detail-label {
+    display: block;
+    color: #A67C62;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.contact-detail-item p {
+    color: #51362F;
+    font-size: 13px;
+}
+
+
+/* =========================
+   03. CONTACT FORM
+========================= */
+
+.contact-form-wrapper {
+    background: #EDE5D9;
+    padding: 55px;
+}
+
+.contact-form {
+    width: 100%;
+}
+
+.form-heading {
+    margin-bottom: 40px;
+}
+
+.form-heading h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 42px;
+    font-weight: 400;
+    color: #29201D;
+}
+
+
+/* FORM ROW */
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+
+/* FORM GROUP */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    color: #51362F;
+    font-size: 11px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid rgba(81, 54, 47, 0.2);
+    background: #F5F0E8;
+    color: #29201D;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    outline: none;
+    border-radius: 0;
+
+    transition:
+        border-color 0.3s ease,
+        background 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #A99A8F;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #A67C62;
+    background: #FFFFFF;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+
+/* SUBMIT BUTTON */
+
+.contact-submit {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 19px 23px;
+
+    background: #29201D;
+    color: #F5F0E8;
+
+    border: 1px solid #29201D;
+    font-family: "DM Sans", sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.contact-submit:hover {
+    background: #A67C62;
+    border-color: #A67C62;
+}
+
+.contact-submit span {
+    font-size: 18px;
+}
+
+.form-note {
+    margin-top: 20px;
+    color: #8B7B70;
+    font-size: 10px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+
+/* =========================
+   04. CONTACT QUOTE
+========================= */
+
+.contact-quote {
+    padding: 110px 8%;
+    background: #29201D;
+    text-align: center;
+}
+
+.quote-symbol {
+    display: block;
+    color: #A67C62;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 80px;
+    line-height: 0.7;
+    margin-bottom: 30px;
+}
+
+.contact-quote h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(40px, 6vw, 70px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #F5F0E8;
+    margin-bottom: 35px;
+}
+
+.contact-quote h2 em {
+    display: block;
+    color: #C5A58D;
+    font-weight: 400;
+}
+
+.quote-brand {
+    color: #D8C6AE;
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+
+/* =========================
+   05. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1000px) {
+
+    .contact-main {
+        gap: 50px;
+        padding: 100px 7%;
+    }
+
+    .contact-form-wrapper {
+        padding: 40px;
+    }
+
+}
+
+
+@media (max-width: 750px) {
+
+    .contact-hero {
+        min-height: 460px;
+        padding: 80px 7%;
+    }
+
+    .contact-hero h1 {
+        font-size: 58px;
+    }
+
+    .contact-hero p {
+        font-size: 13px;
+    }
+
+    .contact-main {
+        grid-template-columns: 1fr;
+        gap: 55px;
+        padding: 80px 7%;
+    }
+
+    .contact-info h2 {
+        font-size: 48px;
+    }
+
+    .contact-description {
+        margin-bottom: 35px;
+    }
+
+    .contact-form-wrapper {
+        padding: 35px 25px;
+    }
+
+    .form-heading h3 {
+        font-size: 36px;
+    }
+
+    .contact-quote {
+        padding: 85px 7%;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .contact-hero h1 {
+        font-size: 48px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-form-wrapper {
+        padding: 30px 20px;
+    }
+
+}
